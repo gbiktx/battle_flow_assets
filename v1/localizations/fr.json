@@ -1077,6 +1077,7 @@
     "CHARGE_BEAM": "Rayon Chargé",
     "CHARM": "Charme",
     "CHILLING_WATER": "Douche Froide",
+    "CHILLING_WATER_PLUS": "Douche Froide+",
     "CLANGING_SCALES": "Vibrécaille",
     "CLOSE_COMBAT": "Close Combat",
     "CONFUSION": "Choc Mental",
@@ -1385,5 +1386,5 @@
     "ZAP_CANNON_PLUS": "Élecanon+",
     "ZEN_HEADBUTT": "Psykoud’Boul"
   },
-  "revision": "sha256-7e13fdb1b2c1e2af66c4c2d3007baf4df30c407dede464cc5cadcfea20e2ee30"
+  "revision": "sha256-66112368b5976cc441656ab51d585dc8d916a5c7af32bcb8936f6aa42fc0476b"
 }

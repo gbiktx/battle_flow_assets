@@ -1,8 +1,8 @@
 {
-  "synced_at": "2026-11-21T19:28:38.977425Z",
+  "synced_at": "2026-12-01T23:19:51.596611Z",
   "source": "pvpoke/src/data/groups/great.json",
   "cup_key": "all-1500",
-  "species_count": 45,
+  "species_count": 47,
   "duplicates_removed": [
     "dunsparce"
   ],
@@ -41,19 +41,19 @@
       ]
     },
     {
-      "speciesId": "carbink",
-      "fastMove": "ROCK_THROW",
-      "chargedMoves": [
-        "ROCK_SLIDE",
-        "MOONBLAST"
-      ]
-    },
-    {
       "speciesId": "charjabug",
       "fastMove": "VOLT_SWITCH",
       "chargedMoves": [
         "X_SCISSOR",
         "DISCHARGE"
+      ]
+    },
+    {
+      "speciesId": "clefable",
+      "fastMove": "FAIRY_WIND",
+      "chargedMoves": [
+        "MYSTICAL_FIRE",
+        "MOONBLAST"
       ]
     },
     {
@@ -82,9 +82,9 @@
     },
     {
       "speciesId": "cradily",
-      "fastMove": "ACID",
+      "fastMove": "INFESTATION",
       "chargedMoves": [
-        "ROCK_TOMB",
+        "ROCK_SLIDE",
         "GRASS_KNOT"
       ]
     },
@@ -92,7 +92,7 @@
       "speciesId": "cramorant",
       "fastMove": "PECK",
       "chargedMoves": [
-        "DIVE",
+        "SURF",
         "FLY"
       ]
     },
@@ -102,14 +102,6 @@
       "chargedMoves": [
         "PSYCHO_BOOST",
         "THUNDERBOLT"
-      ]
-    },
-    {
-      "speciesId": "dondozo",
-      "fastMove": "WATERFALL",
-      "chargedMoves": [
-        "SURF",
-        "OUTRAGE"
       ]
     },
     {
@@ -176,14 +168,6 @@
       ]
     },
     {
-      "speciesId": "furret",
-      "fastMove": "SUCKER_PUNCH",
-      "chargedMoves": [
-        "SWIFT",
-        "TRAILBLAZE"
-      ]
-    },
-    {
       "speciesId": "guzzlord",
       "fastMove": "DRAGON_TAIL",
       "chargedMoves": [
@@ -217,12 +201,21 @@
       ]
     },
     {
-      "speciesId": "kingdra",
-      "fastMove": "DRAGON_BREATH",
+      "speciesId": "lopunny",
+      "fastMove": "LOW_KICK",
       "chargedMoves": [
-        "SURF",
-        "SWIFT"
+        "TRIPLE_AXEL",
+        "THUNDER_PUNCH"
       ]
+    },
+    {
+      "speciesId": "machamp_shadow",
+      "fastMove": "KARATE_CHOP",
+      "chargedMoves": [
+        "CROSS_CHOP",
+        "ROCK_SLIDE"
+      ],
+      "shadowType": "shadow"
     },
     {
       "speciesId": "malamar",
@@ -247,6 +240,15 @@
         "BONE_CLUB",
         "ROCK_SLIDE"
       ]
+    },
+    {
+      "speciesId": "marowak_shadow",
+      "fastMove": "MUD_SLAP",
+      "chargedMoves": [
+        "BONE_CLUB",
+        "ROCK_SLIDE"
+      ],
+      "shadowType": "shadow"
     },
     {
       "speciesId": "medicham",
@@ -281,6 +283,15 @@
       ]
     },
     {
+      "speciesId": "ninetales_alolan_shadow",
+      "fastMove": "POWDER_SNOW",
+      "chargedMoves": [
+        "WEATHER_BALL_ICE",
+        "CHILLING_WATER"
+      ],
+      "shadowType": "shadow"
+    },
+    {
       "speciesId": "ninetales_shadow",
       "fastMove": "EMBER",
       "chargedMoves": [
@@ -307,14 +318,6 @@
       ]
     },
     {
-      "speciesId": "sableye",
-      "fastMove": "SHADOW_CLAW",
-      "chargedMoves": [
-        "FOUL_PLAY",
-        "POWER_GEM"
-      ]
-    },
-    {
       "speciesId": "sableye_shadow",
       "fastMove": "SHADOW_CLAW",
       "chargedMoves": [
@@ -329,6 +332,14 @@
       "chargedMoves": [
         "MUD_BOMB",
         "DISCHARGE"
+      ]
+    },
+    {
+      "speciesId": "stunfisk_galarian",
+      "fastMove": "MUD_SHOT",
+      "chargedMoves": [
+        "ROCK_SLIDE",
+        "EARTHQUAKE"
       ]
     },
     {
@@ -364,14 +375,6 @@
       ]
     },
     {
-      "speciesId": "vigoroth",
-      "fastMove": "SCRATCH",
-      "chargedMoves": [
-        "BODY_SLAM",
-        "BULLDOZE"
-      ]
-    },
-    {
       "speciesId": "ursaluna_shadow",
       "fastMove": "SCRATCH",
       "chargedMoves": [
@@ -379,6 +382,22 @@
         "FIRE_PUNCH"
       ],
       "shadowType": "shadow"
+    },
+    {
+      "speciesId": "vigoroth",
+      "fastMove": "SCRATCH",
+      "chargedMoves": [
+        "BRICK_BREAK",
+        "ROCK_SLIDE"
+      ]
+    },
+    {
+      "speciesId": "furret",
+      "fastMove": "SUCKER_PUNCH",
+      "chargedMoves": [
+        "SWIFT",
+        "BRICK_BREAK"
+      ]
     }
   ]
 }

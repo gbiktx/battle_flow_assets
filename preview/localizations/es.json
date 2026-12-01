@@ -1077,6 +1077,7 @@
     "CHARGE_BEAM": "Rayo Carga",
     "CHARM": "Encanto",
     "CHILLING_WATER": "Agua Fría",
+    "CHILLING_WATER_PLUS": "Agua Fría+",
     "CLANGING_SCALES": "Fragor Escamas",
     "CLOSE_COMBAT": "A Bocajarro",
     "CONFUSION": "Confusión",
@@ -1385,5 +1386,5 @@
     "ZAP_CANNON_PLUS": "Electrocañón+",
     "ZEN_HEADBUTT": "Cabezazo Zen"
   },
-  "revision": "sha256-8963893401c4daf6915f3ea14fecceb53a38bce29388c7d31b2c665345c240ea"
+  "revision": "sha256-9eceaa0fe3ae783abcf85f6fecf0314d61c76cdc4e91bf999ea45cc6cb96161f"
 }

@@ -1077,6 +1077,7 @@
     "CHARGE_BEAM": "चार्ज बीम",
     "CHARM": "चार्म",
     "CHILLING_WATER": "चिलिंग वॉटर",
+    "CHILLING_WATER_PLUS": "चिलिंग वॉटर+",
     "CLANGING_SCALES": "क्लैंगिंग स्केल्ज़",
     "CLOSE_COMBAT": "क्लोज़ कॉम्बैट",
     "CONFUSION": "कंफ़्यूज़न",
@@ -1385,5 +1386,5 @@
     "ZAP_CANNON_PLUS": "ज़ैप कैनन+",
     "ZEN_HEADBUTT": "ज़ेन हेडबट"
   },
-  "revision": "sha256-00590c86e7ea10598b64e3321c4879238e42e456026150b4f18ec858fe9e8b6e"
+  "revision": "sha256-14ffa3376de04748f286b459c7a5e520d3f4a03813478e33925713b0eddefd3a"
 }

@@ -1077,6 +1077,7 @@
     "CHARGE_BEAM": "Carga de Raio",
     "CHARM": "Encantar",
     "CHILLING_WATER": "Água Fria",
+    "CHILLING_WATER_PLUS": "Água Fria+",
     "CLANGING_SCALES": "Batida de Escamas",
     "CLOSE_COMBAT": "Corpo-a-corpo",
     "CONFUSION": "Confusão",
@@ -1385,5 +1386,5 @@
     "ZAP_CANNON_PLUS": "Canhão Zap+",
     "ZEN_HEADBUTT": "Cabeçada Zen"
   },
-  "revision": "sha256-a8cb41213ffd60cbe7298b864ffe91eb84f31a981101d8f1ca4d4bf5b3bbfa7a"
+  "revision": "sha256-c42ccf0093c4b6aaa5aa50e14adba70052e8679c83746851c6c832fb5a366638"
 }

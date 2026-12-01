@@ -1077,6 +1077,7 @@
     "CHARGE_BEAM": "Raggioscossa",
     "CHARM": "Fascino",
     "CHILLING_WATER": "Doccia Fredda",
+    "CHILLING_WATER_PLUS": "Doccia Fredda+",
     "CLANGING_SCALES": "Clamorsquame",
     "CLOSE_COMBAT": "Zuffa",
     "CONFUSION": "Confusione",
@@ -1385,5 +1386,5 @@
     "ZAP_CANNON_PLUS": "Falcecannone+",
     "ZEN_HEADBUTT": "Cozzata Zen"
   },
-  "revision": "sha256-230c5df6a2749922e4e4685b366ede4ee3c9e586a8683a90fc8b80299049cc56"
+  "revision": "sha256-58e74cfdb96bd1a667de7d734fb93a6562447a6bb1d94011bd290ba51e86a94b"
 }

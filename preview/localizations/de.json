@@ -1077,6 +1077,7 @@
     "CHARGE_BEAM": "Ladestrahl",
     "CHARM": "Charme",
     "CHILLING_WATER": "Kalte Dusche",
+    "CHILLING_WATER_PLUS": "Kalte Dusche+",
     "CLANGING_SCALES": "Schuppenrasseln",
     "CLOSE_COMBAT": "Nahkampf",
     "CONFUSION": "Konfusion",
@@ -1385,5 +1386,5 @@
     "ZAP_CANNON_PLUS": "Blitzkanone+",
     "ZEN_HEADBUTT": "Zen-Kopfstoß"
   },
-  "revision": "sha256-9e3e28bc3a333394e4448f6acb990ce36e964d2ea7f6d6b7d92a9c557149426a"
+  "revision": "sha256-f65b391a7fd806d8f2360d49e468ddf1d1b8cf7f251f34c889bb00f6c942adcb"
 }

@@ -1077,6 +1077,7 @@
     "CHARGE_BEAM": "차지빔",
     "CHARM": "애교부리기",
     "CHILLING_WATER": "찬물끼얹기",
+    "CHILLING_WATER_PLUS": "찬물끼얹기+",
     "CLANGING_SCALES": "스케일노이즈",
     "CLOSE_COMBAT": "인파이트",
     "CONFUSION": "염동력",
@@ -1385,5 +1386,5 @@
     "ZAP_CANNON_PLUS": "전자포+",
     "ZEN_HEADBUTT": "사념의박치기"
   },
-  "revision": "sha256-e32a190000c8dc64f23eda79b8e0162db69ad521e8a223bf11889c7b0d6648e8"
+  "revision": "sha256-2e1919c749719a98539db851523a1d205b70ea780af222a2b7d20e89d8bd15e9"
 }

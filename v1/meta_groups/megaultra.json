@@ -1,11 +1,10 @@
 {
-  "synced_at": "2026-09-08T23:56:45.521985Z",
+  "synced_at": "2026-12-01T23:19:51.610834Z",
   "source": "pvpoke/src/data/groups/megaultra.json",
   "cup_key": "mega-2500",
-  "species_count": 49,
+  "species_count": 54,
   "duplicates_removed": [
-    "malamar",
-    "snorlax"
+    "giratina_altered"
   ],
   "entries": [
     {
@@ -73,6 +72,14 @@
         "THUNDER_PUNCH",
         "SUPER_POWER",
         "SEED_BOMB_PLUS"
+      ]
+    },
+    {
+      "speciesId": "clefable",
+      "fastMove": "FAIRY_WIND",
+      "chargedMoves": [
+        "MYSTICAL_FIRE",
+        "MOONBLAST"
       ]
     },
     {
@@ -171,6 +178,12 @@
       "chargedMoves": [
         "ANCIENT_POWER",
         "SHADOW_FORCE"
+      ],
+      "level": 27.5,
+      "ivs": [
+        5,
+        15,
+        8
       ]
     },
     {
@@ -408,6 +421,40 @@
         "CRUNCH",
         "BULLDOZE"
       ]
+    },
+    {
+      "speciesId": "typhlosion",
+      "fastMove": "INCINERATE",
+      "chargedMoves": [
+        "BLAST_BURN",
+        "THUNDER_PUNCH"
+      ]
+    },
+    {
+      "speciesId": "clefable_mega",
+      "fastMove": "FAIRY_WIND",
+      "chargedMoves": [
+        "METEOR_MASH",
+        "MYSTICAL_FIRE",
+        "MOONBLAST_PLUS"
+      ]
+    },
+    {
+      "speciesId": "walrein",
+      "fastMove": "POWDER_SNOW",
+      "chargedMoves": [
+        "ICICLE_SPEAR",
+        "EARTHQUAKE"
+      ]
+    },
+    {
+      "speciesId": "hydreigon_shadow",
+      "fastMove": "DRAGON_BREATH",
+      "chargedMoves": [
+        "BRUTAL_SWING",
+        "FLY"
+      ],
+      "shadowType": "shadow"
     }
   ]
 }

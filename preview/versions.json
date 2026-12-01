@@ -1,22 +1,22 @@
 {
-  "dataVersion": "1.41",
+  "dataVersion": "1.43",
   "forceAppVersion": "4.3.0",
   "latestAppVersion": "4.4.0",
   "gameTranslations": {
     "schemaVersion": 1,
     "revisions": {
-      "de": "sha256-9e3e28bc3a333394e4448f6acb990ce36e964d2ea7f6d6b7d92a9c557149426a",
-      "en": "sha256-0f136ec22b87b7b57f0ff2bb582252d903ed32ecb9f7f8fa87e21f1d1bfd442c",
-      "es": "sha256-8963893401c4daf6915f3ea14fecceb53a38bce29388c7d31b2c665345c240ea",
-      "es-419": "sha256-2e9a6206d730b147e9818156e39907391f7143bdef311928cdb095c6f650d984",
-      "fr": "sha256-7e13fdb1b2c1e2af66c4c2d3007baf4df30c407dede464cc5cadcfea20e2ee30",
-      "hi": "sha256-00590c86e7ea10598b64e3321c4879238e42e456026150b4f18ec858fe9e8b6e",
-      "it": "sha256-230c5df6a2749922e4e4685b366ede4ee3c9e586a8683a90fc8b80299049cc56",
-      "ja": "sha256-a7a57e665e7c738afbc60f62add4a85c8d40200b7c6d95ddb039a56cd5eec31e",
-      "ko": "sha256-e32a190000c8dc64f23eda79b8e0162db69ad521e8a223bf11889c7b0d6648e8",
-      "pt": "sha256-a8cb41213ffd60cbe7298b864ffe91eb84f31a981101d8f1ca4d4bf5b3bbfa7a",
-      "zh-Hans": "sha256-c98c2dfe20449616fb83e44a09ea9696a3114fe25ca051e81d4e4d1e46b012f7",
-      "zh-Hant": "sha256-bff6ee342ff36807eb89ed20df770944debda31cc7375d0ff9694df4cc344647"
+      "de": "sha256-f65b391a7fd806d8f2360d49e468ddf1d1b8cf7f251f34c889bb00f6c942adcb",
+      "en": "sha256-310245468006f472a6e86d18a64ed94d56e7562c6175da95e2ea752bb91ead95",
+      "es": "sha256-9eceaa0fe3ae783abcf85f6fecf0314d61c76cdc4e91bf999ea45cc6cb96161f",
+      "es-419": "sha256-16dfec1e8e138b319c9cb29b7d3e439c1684f4dc6a56d1d935206befdc5db358",
+      "fr": "sha256-66112368b5976cc441656ab51d585dc8d916a5c7af32bcb8936f6aa42fc0476b",
+      "hi": "sha256-14ffa3376de04748f286b459c7a5e520d3f4a03813478e33925713b0eddefd3a",
+      "it": "sha256-58e74cfdb96bd1a667de7d734fb93a6562447a6bb1d94011bd290ba51e86a94b",
+      "ja": "sha256-e5d2db01ad2435bd1a25db2cb6908ea2c2dc8fb293ef2645f6679ca5dc0f50e4",
+      "ko": "sha256-2e1919c749719a98539db851523a1d205b70ea780af222a2b7d20e89d8bd15e9",
+      "pt": "sha256-c42ccf0093c4b6aaa5aa50e14adba70052e8679c83746851c6c832fb5a366638",
+      "zh-Hans": "sha256-21b398a191653792631cddca9a518bbce3d37eae0ab115f659116948b0de47f6",
+      "zh-Hant": "sha256-70716813e0b752d6c47ebb364b2ce3a2e75dd5dc82bcf1da2fce44905afc1841"
     }
   },
   "pokedexCatalog": {

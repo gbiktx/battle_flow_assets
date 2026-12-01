@@ -1077,6 +1077,7 @@
     "CHARGE_BEAM": "充電光束",
     "CHARM": "撒嬌",
     "CHILLING_WATER": "潑冷水",
+    "CHILLING_WATER_PLUS": "潑冷水+",
     "CLANGING_SCALES": "鱗片噪音",
     "CLOSE_COMBAT": "近身戰",
     "CONFUSION": "念力",
@@ -1385,5 +1386,5 @@
     "ZAP_CANNON_PLUS": "電磁炮+",
     "ZEN_HEADBUTT": "意念頭錘"
   },
-  "revision": "sha256-bff6ee342ff36807eb89ed20df770944debda31cc7375d0ff9694df4cc344647"
+  "revision": "sha256-70716813e0b752d6c47ebb364b2ce3a2e75dd5dc82bcf1da2fce44905afc1841"
 }

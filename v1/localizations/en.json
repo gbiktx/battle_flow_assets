@@ -1077,6 +1077,7 @@
     "CHARGE_BEAM": "Charge Beam",
     "CHARM": "Charm",
     "CHILLING_WATER": "Chilling Water",
+    "CHILLING_WATER_PLUS": "Chilling Water+",
     "CLANGING_SCALES": "Clanging Scales",
     "CLOSE_COMBAT": "Close Combat",
     "CONFUSION": "Confusion",
@@ -1385,5 +1386,5 @@
     "ZAP_CANNON_PLUS": "Zap Cannon+",
     "ZEN_HEADBUTT": "Zen Headbutt"
   },
-  "revision": "sha256-0f136ec22b87b7b57f0ff2bb582252d903ed32ecb9f7f8fa87e21f1d1bfd442c"
+  "revision": "sha256-310245468006f472a6e86d18a64ed94d56e7562c6175da95e2ea752bb91ead95"
 }

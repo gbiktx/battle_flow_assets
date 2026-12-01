@@ -97,7 +97,13 @@
       "name": "love",
       "title": "Love Cup",
       "cpLimit": "1500",
-      "active": false
+      "active": false,
+      "schedule": [
+        {
+          "from": "2027-02-09T13:00:00-08:00",
+          "to": "2027-02-16T13:00:00-08:00"
+        }
+      ]
     },
     {
       "name": "scroll",
@@ -179,7 +185,13 @@
       "name": "jungle",
       "title": "Jungle Cup",
       "cpLimit": "1500",
-      "active": false
+      "active": false,
+      "schedule": [
+        {
+          "from": "2027-01-12T13:00:00-08:00",
+          "to": "2027-01-19T13:00:00-08:00"
+        }
+      ]
     },
     {
       "name": "halloween",
@@ -203,7 +215,17 @@
       "name": "holiday",
       "title": "Holiday Cup",
       "cpLimit": "1500",
-      "active": false
+      "active": false,
+      "schedule": [
+        {
+          "from": "2026-12-15T13:00:00-08:00",
+          "to": "2026-12-22T13:00:00-08:00"
+        },
+        {
+          "from": "2026-12-22T13:00:00-08:00",
+          "to": "2026-12-29T13:00:00-08:00"
+        }
+      ]
     },
     {
       "name": "kanto",
@@ -330,6 +352,46 @@
         {
           "from": "2026-11-18T13:00:00-07:00",
           "to": "2026-11-25T13:00:00-07:00"
+        }
+      ]
+    },
+    {
+      "name": "mountain",
+      "title": "Mountain Cup",
+      "cpLimit": "1500",
+      "active": false,
+      "schedule": [
+        {
+          "from": "2026-12-08T13:00:00-08:00",
+          "to": "2026-12-15T13:00:00-08:00"
+        }
+      ]
+    },
+    {
+      "name": "fighting",
+      "title": "Fighting Cup",
+      "cpLimit": "1500",
+      "active": false,
+      "schedule": [
+        {
+          "from": "2027-01-05T13:00:00-08:00",
+          "to": "2027-01-12T13:00:00-08:00"
+        }
+      ]
+    },
+    {
+      "name": "euic2027",
+      "title": "EUIC 2027",
+      "cpLimit": "1500",
+      "active": false,
+      "schedule": [
+        {
+          "from": "2027-02-09T13:00:00-08:00",
+          "to": "2027-02-16T13:00:00-08:00"
+        },
+        {
+          "from": "2027-02-16T13:00:00-08:00",
+          "to": "2027-02-23T13:00:00-08:00"
         }
       ]
     }
@@ -550,11 +612,28 @@
       "active": false
     }
   ],
-  "version": "1.43",
+  "version": "1.45",
   "forceAppVersion": "4.3.0",
   "showGblCalendar": true,
   "showMetaProfiles": true,
   "seasons": [
+    {
+      "name": "Daydream Destinations",
+      "start": "2026-12-01T13:00:00-08:00",
+      "nameLocalized": {
+        "es": "Destinos de Ensueño",
+        "es-419": "Destinos de Ensueño",
+        "fr": "Destinations de rêve",
+        "de": "Traumhafte Reiseziele",
+        "it": "Destinazioni da sogno",
+        "pt": "Destinos dos Sonhos",
+        "ja": "うたた寝の途（みち）",
+        "ko": "꿈꾸던 길",
+        "zh-Hans": "梦途漫漫",
+        "zh-Hant": "夢途漫漫",
+        "zh": "梦途漫漫"
+      }
+    },
     {
       "name": "Twilight Trails",
       "start": "2026-09-08T13:00:00-07:00",

@@ -1077,6 +1077,7 @@
     "CHARGE_BEAM": "チャージビーム",
     "CHARM": "あまえる",
     "CHILLING_WATER": "ひやみず",
+    "CHILLING_WATER_PLUS": "ひやみず+",
     "CLANGING_SCALES": "スケイルノイズ",
     "CLOSE_COMBAT": "インファイト",
     "CONFUSION": "ねんりき",
@@ -1385,5 +1386,5 @@
     "ZAP_CANNON_PLUS": "でんじほう+",
     "ZEN_HEADBUTT": "しねんのずつき"
   },
-  "revision": "sha256-a7a57e665e7c738afbc60f62add4a85c8d40200b7c6d95ddb039a56cd5eec31e"
+  "revision": "sha256-e5d2db01ad2435bd1a25db2cb6908ea2c2dc8fb293ef2645f6679ca5dc0f50e4"
 }

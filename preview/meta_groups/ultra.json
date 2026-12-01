@@ -1,11 +1,10 @@
 {
-  "synced_at": "2026-09-08T23:37:31.555293Z",
+  "synced_at": "2026-12-01T23:31:38.558182Z",
   "source": "pvpoke/src/data/groups/ultra.json",
   "cup_key": "all-2500",
-  "species_count": 43,
+  "species_count": 46,
   "duplicates_removed": [
-    "snorlax",
-    "malamar"
+    "giratina_altered"
   ],
   "entries": [
     {
@@ -51,6 +50,14 @@
       ]
     },
     {
+      "speciesId": "clefable",
+      "fastMove": "FAIRY_WIND",
+      "chargedMoves": [
+        "MYSTICAL_FIRE",
+        "MOONBLAST"
+      ]
+    },
+    {
       "speciesId": "cobalion",
       "fastMove": "DOUBLE_KICK",
       "chargedMoves": [
@@ -72,6 +79,22 @@
       "chargedMoves": [
         "GRASS_KNOT",
         "MOONBLAST"
+      ]
+    },
+    {
+      "speciesId": "dondozo",
+      "fastMove": "WATERFALL",
+      "chargedMoves": [
+        "SURF",
+        "OUTRAGE"
+      ]
+    },
+    {
+      "speciesId": "dusknoir",
+      "fastMove": "ASTONISH",
+      "chargedMoves": [
+        "DYNAMIC_PUNCH",
+        "SHADOW_PUNCH"
       ]
     },
     {
@@ -121,6 +144,12 @@
       "chargedMoves": [
         "ANCIENT_POWER",
         "SHADOW_FORCE"
+      ],
+      "level": 27.5,
+      "ivs": [
+        5,
+        15,
+        8
       ]
     },
     {
@@ -180,11 +209,35 @@
       ]
     },
     {
+      "speciesId": "melmetal",
+      "fastMove": "THUNDER_SHOCK",
+      "chargedMoves": [
+        "DOUBLE_IRON_BASH",
+        "DYNAMIC_PUNCH"
+      ]
+    },
+    {
+      "speciesId": "mimikyu",
+      "fastMove": "SHADOW_CLAW",
+      "chargedMoves": [
+        "SHADOW_SNEAK",
+        "PLAY_ROUGH"
+      ]
+    },
+    {
       "speciesId": "moltres_galarian",
       "fastMove": "SUCKER_PUNCH",
       "chargedMoves": [
         "FLY",
         "BRAVE_BIRD"
+      ]
+    },
+    {
+      "speciesId": "muk_alolan",
+      "fastMove": "POISON_JAB",
+      "chargedMoves": [
+        "BRUTAL_SWING",
+        "ICE_PUNCH"
       ]
     },
     {
@@ -205,11 +258,27 @@
       "shadowType": "shadow"
     },
     {
-      "speciesId": "regidrago",
-      "fastMove": "DRAGON_BREATH",
+      "speciesId": "primarina",
+      "fastMove": "WATERFALL",
       "chargedMoves": [
-        "DRAGON_ENERGY",
-        "VICE_GRIP"
+        "MOONBLAST",
+        "HYDRO_CANNON"
+      ]
+    },
+    {
+      "speciesId": "rillaboom",
+      "fastMove": "SCRATCH",
+      "chargedMoves": [
+        "DRUM_BEATING",
+        "EARTH_POWER"
+      ]
+    },
+    {
+      "speciesId": "seismitoad",
+      "fastMove": "MUD_SHOT",
+      "chargedMoves": [
+        "EARTH_POWER",
+        "ICY_WIND"
       ]
     },
     {
@@ -218,6 +287,22 @@
       "chargedMoves": [
         "TORCH_SONG",
         "SHADOW_BALL"
+      ]
+    },
+    {
+      "speciesId": "snorlax",
+      "fastMove": "PSYWAVE",
+      "chargedMoves": [
+        "BODY_SLAM",
+        "SUPER_POWER"
+      ]
+    },
+    {
+      "speciesId": "swampert",
+      "fastMove": "MUD_SHOT",
+      "chargedMoves": [
+        "HYDRO_CANNON",
+        "EARTHQUAKE"
       ]
     },
     {
@@ -278,83 +363,28 @@
       ]
     },
     {
-      "speciesId": "swampert",
-      "fastMove": "MUD_SHOT",
+      "speciesId": "hydreigon_shadow",
+      "fastMove": "DRAGON_BREATH",
       "chargedMoves": [
-        "HYDRO_CANNON",
+        "BRUTAL_SWING",
+        "FLY"
+      ],
+      "shadowType": "shadow"
+    },
+    {
+      "speciesId": "walrein",
+      "fastMove": "POWDER_SNOW",
+      "chargedMoves": [
+        "ICICLE_SPEAR",
         "EARTHQUAKE"
       ]
     },
     {
-      "speciesId": "seismitoad",
-      "fastMove": "MUD_SHOT",
+      "speciesId": "typhlosion",
+      "fastMove": "INCINERATE",
       "chargedMoves": [
-        "EARTH_POWER",
-        "ICY_WIND"
-      ]
-    },
-    {
-      "speciesId": "snorlax",
-      "fastMove": "PSYWAVE",
-      "chargedMoves": [
-        "BODY_SLAM",
-        "SUPER_POWER"
-      ]
-    },
-    {
-      "speciesId": "mimikyu",
-      "fastMove": "SHADOW_CLAW",
-      "chargedMoves": [
-        "SHADOW_SNEAK",
-        "PLAY_ROUGH"
-      ]
-    },
-    {
-      "speciesId": "melmetal",
-      "fastMove": "THUNDER_SHOCK",
-      "chargedMoves": [
-        "DOUBLE_IRON_BASH",
-        "DYNAMIC_PUNCH"
-      ]
-    },
-    {
-      "speciesId": "dusknoir",
-      "fastMove": "ASTONISH",
-      "chargedMoves": [
-        "DYNAMIC_PUNCH",
-        "SHADOW_PUNCH"
-      ]
-    },
-    {
-      "speciesId": "rillaboom",
-      "fastMove": "SCRATCH",
-      "chargedMoves": [
-        "DRUM_BEATING",
-        "EARTH_POWER"
-      ]
-    },
-    {
-      "speciesId": "dondozo",
-      "fastMove": "WATERFALL",
-      "chargedMoves": [
-        "SURF",
-        "OUTRAGE"
-      ]
-    },
-    {
-      "speciesId": "primarina",
-      "fastMove": "WATERFALL",
-      "chargedMoves": [
-        "MOONBLAST",
-        "HYDRO_CANNON"
-      ]
-    },
-    {
-      "speciesId": "muk_alolan",
-      "fastMove": "POISON_JAB",
-      "chargedMoves": [
-        "BRUTAL_SWING",
-        "ICE_PUNCH"
+        "BLAST_BURN",
+        "THUNDER_PUNCH"
       ]
     }
   ]
