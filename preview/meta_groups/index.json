@@ -1,8 +1,9 @@
 {
-  "synced_at": "2026-11-26T21:28:28.856235Z",
+  "synced_at": "2026-12-07T03:23:34.292063Z",
   "groups": {
     "all-1500": "great.json",
     "mega-1500": "megagreat.json",
+    "mountain-1500": "mountain.json",
     "all-2500": "ultra.json",
     "mega-2500": "megaultra.json",
     "all-10000": "master.json",
