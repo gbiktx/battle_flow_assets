@@ -347,8 +347,12 @@
       "name": "euic2027",
       "title": "EUIC 2027",
       "cpLimit": "1500",
-      "active": false,
+      "active": true,
       "schedule": [
+        {
+          "from": "2026-12-09T13:00:00-08:00",
+          "to": "2027-02-09T13:00:00-08:00"
+        },
         {
           "from": "2027-02-09T13:00:00-08:00",
           "to": "2027-02-16T13:00:00-08:00"
@@ -552,7 +556,7 @@
       "active": false
     }
   ],
-  "version": "1.46",
+  "version": "1.47",
   "forceAppVersion": "300",
   "seasons": [
     {

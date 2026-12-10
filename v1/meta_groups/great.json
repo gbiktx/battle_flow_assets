@@ -1,12 +1,9 @@
 {
-  "synced_at": "2026-12-07T03:33:07.894996Z",
+  "synced_at": "2026-12-10T16:04:13.229437Z",
   "source": "pvpoke/src/data/groups/great.json",
   "cup_key": "all-1500",
-  "species_count": 47,
-  "duplicates_removed": [
-    "dunsparce",
-    "clefable"
-  ],
+  "species_count": 43,
+  "duplicates_removed": [],
   "entries": [
     {
       "speciesId": "altaria",
@@ -252,14 +249,6 @@
       "shadowType": "shadow"
     },
     {
-      "speciesId": "medicham",
-      "fastMove": "PSYCHO_CUT",
-      "chargedMoves": [
-        "ICE_PUNCH",
-        "DYNAMIC_PUNCH"
-      ]
-    },
-    {
       "speciesId": "melmetal",
       "fastMove": "THUNDER_SHOCK",
       "chargedMoves": [
@@ -282,15 +271,6 @@
         "AURA_WHEEL_ELECTRIC",
         "PSYCHIC_FANGS"
       ]
-    },
-    {
-      "speciesId": "ninetales_alolan_shadow",
-      "fastMove": "POWDER_SNOW",
-      "chargedMoves": [
-        "WEATHER_BALL_ICE",
-        "CHILLING_WATER"
-      ],
-      "shadowType": "shadow"
     },
     {
       "speciesId": "ninetales_shadow",
@@ -336,14 +316,6 @@
       ]
     },
     {
-      "speciesId": "stunfisk_galarian",
-      "fastMove": "MUD_SHOT",
-      "chargedMoves": [
-        "ROCK_SLIDE",
-        "EARTHQUAKE"
-      ]
-    },
-    {
       "speciesId": "talonflame",
       "fastMove": "INCINERATE",
       "chargedMoves": [
@@ -368,11 +340,11 @@
       ]
     },
     {
-      "speciesId": "umbreon",
-      "fastMove": "SNARL",
+      "speciesId": "toxapex",
+      "fastMove": "BITE",
       "chargedMoves": [
-        "DARK_PULSE",
-        "LAST_RESORT"
+        "BRINE",
+        "SLUDGE_WAVE"
       ]
     },
     {
@@ -390,14 +362,6 @@
       "chargedMoves": [
         "BRICK_BREAK",
         "ROCK_SLIDE"
-      ]
-    },
-    {
-      "speciesId": "toxapex",
-      "fastMove": "BITE",
-      "chargedMoves": [
-        "BRINE",
-        "SLUDGE_WAVE"
       ]
     }
   ]
