@@ -182,7 +182,7 @@
       "name": "holiday",
       "title": "Holiday Cup",
       "cpLimit": "1500",
-      "active": false,
+      "active": true,
       "schedule": [
         {
           "from": "2026-12-15T13:00:00-08:00",
@@ -556,7 +556,7 @@
       "active": false
     }
   ],
-  "version": "1.47",
+  "version": "1.48",
   "forceAppVersion": "300",
   "seasons": [
     {
