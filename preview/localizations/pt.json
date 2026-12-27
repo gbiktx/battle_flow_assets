@@ -1043,6 +1043,7 @@
     "AQUA_JET": "Aqua Jato",
     "AQUA_STEP": "Passo Aquático",
     "AQUA_TAIL": "Aqua Cauda",
+    "ARMOR_CANNON": "Canhão de Armadura",
     "ASTONISH": "Abismar",
     "AURA_SPHERE": "Aura Esférica",
     "AURA_WHEEL_DARK": "Roda de Aura",
@@ -1053,6 +1054,7 @@
     "BEHEMOTH_BASH": "Pancada Colossal",
     "BEHEMOTH_BLADE": "Espada Colossal",
     "BITE": "Mordida",
+    "BITTER_BLADE": "Lâmina Cruel",
     "BLAST_BURN": "Queimadura Explosiva",
     "BLAZE_KICK": "Chute Labareda",
     "BLEAKWIND_STORM": "Tempestade Álgida",
@@ -1095,6 +1097,7 @@
     "DIG": "Cavar",
     "DISARMING_VOICE": "Voz Desarmante",
     "DISCHARGE": "Descarga",
+    "DISCHARGE_PLUS": "Descarga+",
     "DIVE": "Mergulho",
     "DOOM_DESIRE": "Desejo Cruel",
     "DOUBLE_IRON_BASH": "Pancada de Ferro Dupla",
@@ -1190,6 +1193,7 @@
     "HYPER_BEAM": "Hiper-raio",
     "HYPER_FANG": "Hiperpresa",
     "ICE_BEAM": "Raio Congelante",
+    "ICE_BEAM_PLUS": "Raio Congelante+",
     "ICE_BURN": "Queimadura de Gelo",
     "ICE_FANG": "Presa de Gelo",
     "ICE_PUNCH": "Soco de Gelo",
@@ -1235,6 +1239,7 @@
     "MUD_BOMB": "Bomba de Lama",
     "MUD_SHOT": "Tiro de Lama",
     "MUD_SLAP": "Tapa de Lama",
+    "MULTI_ATTACK": "Multi-Attack",
     "MYSTICAL_FIRE": "Fogo Místico",
     "MYSTICAL_FIRE_PLUS": "Fogo Místico+",
     "NATURES_MADNESS": "Ira da Natureza",
@@ -1319,7 +1324,7 @@
     "SMACK_DOWN": "Derrubada",
     "SNARL": "Rosnado",
     "SNIPE_SHOT": "Tiro Certeiro",
-    "SOAK": "Soak",
+    "SOAK": "Ensopar",
     "SOLAR_BEAM": "Raio Solar",
     "SPACIAL_REND": "Laceração Espacial",
     "SPARK": "Faísca",
@@ -1386,5 +1391,5 @@
     "ZAP_CANNON_PLUS": "Canhão Zap+",
     "ZEN_HEADBUTT": "Cabeçada Zen"
   },
-  "revision": "sha256-c42ccf0093c4b6aaa5aa50e14adba70052e8679c83746851c6c832fb5a366638"
+  "revision": "sha256-66b2b473c9baac3901f2e4b4fdaae02860ffd142101712fca565e51cc56cb12e"
 }

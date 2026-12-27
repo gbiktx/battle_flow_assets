@@ -1043,6 +1043,7 @@
     "AQUA_JET": "Acuajet",
     "AQUA_STEP": "Danza Acuática",
     "AQUA_TAIL": "Cola de Agua",
+    "ARMOR_CANNON": "Cañón Armadura",
     "ASTONISH": "Impresión",
     "AURA_SPHERE": "Aura Esfera",
     "AURA_WHEEL_DARK": "Rueda Aural",
@@ -1053,6 +1054,7 @@
     "BEHEMOTH_BASH": "Golpe Supremo",
     "BEHEMOTH_BLADE": "Corte Supremo",
     "BITE": "Mordida",
+    "BITTER_BLADE": "Espada Lamento",
     "BLAST_BURN": "Anillo de Fuego",
     "BLAZE_KICK": "Patada Ígnea",
     "BLEAKWIND_STORM": "Vendaval Gélido",
@@ -1095,6 +1097,7 @@
     "DIG": "Excavar",
     "DISARMING_VOICE": "Voz Encantadora",
     "DISCHARGE": "Chispazo",
+    "DISCHARGE_PLUS": "Chispazo+",
     "DIVE": "Buceo",
     "DOOM_DESIRE": "Deseo Final",
     "DOUBLE_IRON_BASH": "Ferropuño Doble",
@@ -1190,6 +1193,7 @@
     "HYPER_BEAM": "Hiperrayo",
     "HYPER_FANG": "Hipercolmillo",
     "ICE_BEAM": "Rayo de Hielo",
+    "ICE_BEAM_PLUS": "Rayo de Hielo+",
     "ICE_BURN": "Llama Gélida",
     "ICE_FANG": "Colmillo de Hielo",
     "ICE_PUNCH": "Puño Hielo",
@@ -1235,6 +1239,7 @@
     "MUD_BOMB": "Bomba Fango",
     "MUD_SHOT": "Disparo de Lodo",
     "MUD_SLAP": "Bofetón Lodo",
+    "MULTI_ATTACK": "Multiataque",
     "MYSTICAL_FIRE": "Fuego Místico",
     "MYSTICAL_FIRE_PLUS": "Fuego Místico+",
     "NATURES_MADNESS": "Ira Natural",
@@ -1386,5 +1391,5 @@
     "ZAP_CANNON_PLUS": "Electrocañón+",
     "ZEN_HEADBUTT": "Cabezazo Zen"
   },
-  "revision": "sha256-16dfec1e8e138b319c9cb29b7d3e439c1684f4dc6a56d1d935206befdc5db358"
+  "revision": "sha256-79238ec4fa5e9d135b622d001ebaf616055cada4b3b15cd23774ddf821f97be5"
 }

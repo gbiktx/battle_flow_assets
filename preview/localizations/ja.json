@@ -1043,6 +1043,7 @@
     "AQUA_JET": "アクアジェット",
     "AQUA_STEP": "アクアステップ",
     "AQUA_TAIL": "アクアテール",
+    "ARMOR_CANNON": "アーマーキャノン",
     "ASTONISH": "おどろかす",
     "AURA_SPHERE": "はどうだん",
     "AURA_WHEEL_DARK": "オーラぐるま",
@@ -1053,6 +1054,7 @@
     "BEHEMOTH_BASH": "きょじゅうだん",
     "BEHEMOTH_BLADE": "きょじゅうざん",
     "BITE": "かみつく",
+    "BITTER_BLADE": "むねんのつるぎ",
     "BLAST_BURN": "ブラストバーン",
     "BLAZE_KICK": "ブレイズキック",
     "BLEAKWIND_STORM": "こがらしあらし",
@@ -1095,6 +1097,7 @@
     "DIG": "あなをほる",
     "DISARMING_VOICE": "チャームボイス",
     "DISCHARGE": "ほうでん",
+    "DISCHARGE_PLUS": "ほうでん+",
     "DIVE": "ダイビング",
     "DOOM_DESIRE": "はめつのねがい",
     "DOUBLE_IRON_BASH": "ダブルパンツァー",
@@ -1190,6 +1193,7 @@
     "HYPER_BEAM": "はかいこうせん",
     "HYPER_FANG": "ひっさつまえば",
     "ICE_BEAM": "れいとうビーム",
+    "ICE_BEAM_PLUS": "れいとうビーム+",
     "ICE_BURN": "コールドフレア",
     "ICE_FANG": "こおりのキバ",
     "ICE_PUNCH": "れいとうパンチ",
@@ -1235,6 +1239,7 @@
     "MUD_BOMB": "どろばくだん",
     "MUD_SHOT": "マッドショット",
     "MUD_SLAP": "どろかけ",
+    "MULTI_ATTACK": "マルチアタック",
     "MYSTICAL_FIRE": "マジカルフレイム",
     "MYSTICAL_FIRE_PLUS": "マジカルフレイム+",
     "NATURES_MADNESS": "しぜんのいかり",
@@ -1386,5 +1391,5 @@
     "ZAP_CANNON_PLUS": "でんじほう+",
     "ZEN_HEADBUTT": "しねんのずつき"
   },
-  "revision": "sha256-e5d2db01ad2435bd1a25db2cb6908ea2c2dc8fb293ef2645f6679ca5dc0f50e4"
+  "revision": "sha256-4846c802fbee7c6ccedaabe385fc35450cc46c6211c976149e20cb068c06f844"
 }
