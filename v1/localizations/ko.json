@@ -1043,6 +1043,7 @@
     "AQUA_JET": "아쿠아제트",
     "AQUA_STEP": "아쿠아스텝",
     "AQUA_TAIL": "아쿠아테일",
+    "ARMOR_CANNON": "아머캐논",
     "ASTONISH": "놀래키기",
     "AURA_SPHERE": "파동탄",
     "AURA_WHEEL_DARK": "오라휠",
@@ -1053,6 +1054,7 @@
     "BEHEMOTH_BASH": "거수탄",
     "BEHEMOTH_BLADE": "거수참",
     "BITE": "물기",
+    "BITTER_BLADE": "원념의칼",
     "BLAST_BURN": "블라스트번",
     "BLAZE_KICK": "블레이즈킥",
     "BLEAKWIND_STORM": "찬바람폭풍",
@@ -1095,6 +1097,7 @@
     "DIG": "구멍파기",
     "DISARMING_VOICE": "차밍보이스",
     "DISCHARGE": "방전",
+    "DISCHARGE_PLUS": "방전+",
     "DIVE": "다이빙",
     "DOOM_DESIRE": "파멸의소원",
     "DOUBLE_IRON_BASH": "더블펀처",
@@ -1190,6 +1193,7 @@
     "HYPER_BEAM": "파괴광선",
     "HYPER_FANG": "필살앞니",
     "ICE_BEAM": "냉동빔",
+    "ICE_BEAM_PLUS": "냉동빔+",
     "ICE_BURN": "콜드플레어",
     "ICE_FANG": "얼음엄니",
     "ICE_PUNCH": "냉동펀치",
@@ -1235,6 +1239,7 @@
     "MUD_BOMB": "진흙폭탄",
     "MUD_SHOT": "머드샷",
     "MUD_SLAP": "진흙뿌리기",
+    "MULTI_ATTACK": "멀티어택",
     "MYSTICAL_FIRE": "매지컬플레임",
     "MYSTICAL_FIRE_PLUS": "매지컬플레임+",
     "NATURES_MADNESS": "자연의분노",
@@ -1386,5 +1391,5 @@
     "ZAP_CANNON_PLUS": "전자포+",
     "ZEN_HEADBUTT": "사념의박치기"
   },
-  "revision": "sha256-2e1919c749719a98539db851523a1d205b70ea780af222a2b7d20e89d8bd15e9"
+  "revision": "sha256-9f6672967b5a879e443adaecbbe14fc92a927f1a867304c367f58b4c93511273"
 }

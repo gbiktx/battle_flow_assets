@@ -1,12 +1,9 @@
 {
-  "synced_at": "2026-12-14T01:39:22.871808Z",
+  "synced_at": "2026-12-27T21:00:36.228032Z",
   "source": "pvpoke/src/data/groups/holiday.json",
   "cup_key": "holiday-1500",
-  "species_count": 38,
-  "duplicates_removed": [
-    "doublade",
-    "ninetales_alolan"
-  ],
+  "species_count": 37,
+  "duplicates_removed": [],
   "entries": [
     {
       "speciesId": "aegislash_shield",
@@ -40,6 +37,23 @@
         "WEATHER_BALL_ICE",
         "METEOR_BEAM"
       ]
+    },
+    {
+      "speciesId": "cetitan",
+      "fastMove": "POWDER_SNOW",
+      "chargedMoves": [
+        "ICICLE_SPEAR",
+        "SUPER_POWER"
+      ]
+    },
+    {
+      "speciesId": "charizard_shadow",
+      "fastMove": "EMBER",
+      "chargedMoves": [
+        "BLAST_BURN",
+        "AIR_CUTTER"
+      ],
+      "shadowType": "shadow"
     },
     {
       "speciesId": "charjabug",
@@ -123,6 +137,22 @@
       "shadowType": "shadow"
     },
     {
+      "speciesId": "eelektrik",
+      "fastMove": "VOLT_SWITCH",
+      "chargedMoves": [
+        "AQUA_TAIL",
+        "LUNGE"
+      ]
+    },
+    {
+      "speciesId": "froslass",
+      "fastMove": "POWDER_SNOW",
+      "chargedMoves": [
+        "TRIPLE_AXEL",
+        "SHADOW_BALL"
+      ]
+    },
+    {
       "speciesId": "furret",
       "fastMove": "SUCKER_PUNCH",
       "chargedMoves": [
@@ -155,6 +185,14 @@
       ]
     },
     {
+      "speciesId": "lopunny",
+      "fastMove": "LOW_KICK",
+      "chargedMoves": [
+        "TRIPLE_AXEL",
+        "THUNDER_PUNCH"
+      ]
+    },
+    {
       "speciesId": "mandibuzz",
       "fastMove": "SNARL",
       "chargedMoves": [
@@ -171,19 +209,27 @@
       ]
     },
     {
-      "speciesId": "morpeko_full_belly",
-      "fastMove": "THUNDER_SHOCK",
-      "chargedMoves": [
-        "AURA_WHEEL_ELECTRIC",
-        "PSYCHIC_FANGS"
-      ]
-    },
-    {
       "speciesId": "ninetales_alolan",
       "fastMove": "POWDER_SNOW",
       "chargedMoves": [
         "WEATHER_BALL_ICE",
         "CHILLING_WATER"
+      ]
+    },
+    {
+      "speciesId": "oranguru",
+      "fastMove": "CONFUSION",
+      "chargedMoves": [
+        "BRUTAL_SWING",
+        "TRAILBLAZE"
+      ]
+    },
+    {
+      "speciesId": "pyroar",
+      "fastMove": "INCINERATE",
+      "chargedMoves": [
+        "DARK_PULSE",
+        "SWIFT"
       ]
     },
     {
@@ -236,22 +282,6 @@
       ]
     },
     {
-      "speciesId": "walrein",
-      "fastMove": "POWDER_SNOW",
-      "chargedMoves": [
-        "ICICLE_SPEAR",
-        "EARTHQUAKE"
-      ]
-    },
-    {
-      "speciesId": "pyroar",
-      "fastMove": "INCINERATE",
-      "chargedMoves": [
-        "DARK_PULSE",
-        "SWIFT"
-      ]
-    },
-    {
       "speciesId": "vigoroth",
       "fastMove": "SCRATCH",
       "chargedMoves": [
@@ -260,35 +290,11 @@
       ]
     },
     {
-      "speciesId": "lopunny",
-      "fastMove": "LOW_KICK",
-      "chargedMoves": [
-        "TRIPLE_AXEL",
-        "THUNDER_PUNCH"
-      ]
-    },
-    {
-      "speciesId": "cetitan",
+      "speciesId": "walrein",
       "fastMove": "POWDER_SNOW",
       "chargedMoves": [
         "ICICLE_SPEAR",
-        "SUPER_POWER"
-      ]
-    },
-    {
-      "speciesId": "eelektrik",
-      "fastMove": "VOLT_SWITCH",
-      "chargedMoves": [
-        "AQUA_TAIL",
-        "LUNGE"
-      ]
-    },
-    {
-      "speciesId": "oranguru",
-      "fastMove": "CONFUSION",
-      "chargedMoves": [
-        "BRUTAL_SWING",
-        "TRAILBLAZE"
+        "EARTHQUAKE"
       ]
     },
     {
@@ -297,23 +303,6 @@
       "chargedMoves": [
         "ICY_WIND",
         "SWIFT"
-      ]
-    },
-    {
-      "speciesId": "charizard_shadow",
-      "fastMove": "EMBER",
-      "chargedMoves": [
-        "BLAST_BURN",
-        "AIR_CUTTER"
-      ],
-      "shadowType": "shadow"
-    },
-    {
-      "speciesId": "froslass",
-      "fastMove": "POWDER_SNOW",
-      "chargedMoves": [
-        "TRIPLE_AXEL",
-        "SHADOW_BALL"
       ]
     }
   ]

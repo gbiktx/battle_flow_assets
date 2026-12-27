@@ -1043,6 +1043,7 @@
     "AQUA_JET": "Aqua-Jet",
     "AQUA_STEP": "Danse Aquatique",
     "AQUA_TAIL": "Hydro-Queue",
+    "ARMOR_CANNON": "Canon Blindé",
     "ASTONISH": "Étonnement",
     "AURA_SPHERE": "Aurasphère",
     "AURA_WHEEL_DARK": "Roue Libre",
@@ -1053,6 +1054,7 @@
     "BEHEMOTH_BASH": "Aegis Maxima",
     "BEHEMOTH_BLADE": "Gladius Maximus",
     "BITE": "Morsure",
+    "BITTER_BLADE": "Lame en Peine",
     "BLAST_BURN": "Rafale Feu",
     "BLAZE_KICK": "Pied Brûleur",
     "BLEAKWIND_STORM": "Typhon Hivernal",
@@ -1095,6 +1097,7 @@
     "DIG": "Tunnel",
     "DISARMING_VOICE": "Voix Enjôleuse",
     "DISCHARGE": "Coup d’Jus",
+    "DISCHARGE_PLUS": "Coup d’Jus+",
     "DIVE": "Plongée",
     "DOOM_DESIRE": "Carnareket",
     "DOUBLE_IRON_BASH": "Écrous d’Poing",
@@ -1190,6 +1193,7 @@
     "HYPER_BEAM": "Ultralaser",
     "HYPER_FANG": "Croc de Mort",
     "ICE_BEAM": "Laser Glace",
+    "ICE_BEAM_PLUS": "Laser Glace+",
     "ICE_BURN": "Feu Glacé",
     "ICE_FANG": "Crocs Givre",
     "ICE_PUNCH": "Poing Glace",
@@ -1235,6 +1239,7 @@
     "MUD_BOMB": "Boue-Bombe",
     "MUD_SHOT": "Tir de Boue",
     "MUD_SLAP": "Coud’Boue",
+    "MULTI_ATTACK": "Coup Varia-Type",
     "MYSTICAL_FIRE": "Feu Ensorcelé",
     "MYSTICAL_FIRE_PLUS": "Feu Ensorcelé+",
     "NATURES_MADNESS": "Ire de la Nature",
@@ -1386,5 +1391,5 @@
     "ZAP_CANNON_PLUS": "Élecanon+",
     "ZEN_HEADBUTT": "Psykoud’Boul"
   },
-  "revision": "sha256-66112368b5976cc441656ab51d585dc8d916a5c7af32bcb8936f6aa42fc0476b"
+  "revision": "sha256-b3074545d23a4f4cb9f02e41af157f4f3fe2a2d413b11bbccc48d1e88d2abb0c"
 }

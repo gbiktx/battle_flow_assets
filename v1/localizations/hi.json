@@ -1043,6 +1043,7 @@
     "AQUA_JET": "ऐक्वा जेट",
     "AQUA_STEP": "एक्वा स्टेप",
     "AQUA_TAIL": "ऐक्वा टेल",
+    "ARMOR_CANNON": "आर्मर कैनन",
     "ASTONISH": "ऐस्टॉनिश",
     "AURA_SPHERE": "ऑरा स्फ़ीयर",
     "AURA_WHEEL_DARK": "ऑरा व्हील",
@@ -1053,6 +1054,7 @@
     "BEHEMOTH_BASH": "बहीमथ बैश",
     "BEHEMOTH_BLADE": "बहीमथ ब्लेड",
     "BITE": "बाइट",
+    "BITTER_BLADE": "बिटर ब्लेड",
     "BLAST_BURN": "ब्लास्ट बर्न",
     "BLAZE_KICK": "ब्लेज़ किक",
     "BLEAKWIND_STORM": "Bleakwind Storm",
@@ -1095,6 +1097,7 @@
     "DIG": "खोदना",
     "DISARMING_VOICE": "चार्मिंग वॉइस",
     "DISCHARGE": "डिस्चार्ज",
+    "DISCHARGE_PLUS": "डिस्चार्ज+",
     "DIVE": "Dive",
     "DOOM_DESIRE": "डूम डिज़ायर",
     "DOUBLE_IRON_BASH": "डबल आइरन बैश",
@@ -1190,6 +1193,7 @@
     "HYPER_BEAM": "हाइपर बीम",
     "HYPER_FANG": "हाइपर फ़ैंग",
     "ICE_BEAM": "आइस बीम",
+    "ICE_BEAM_PLUS": "आइस बीम+",
     "ICE_BURN": "आइस बर्न",
     "ICE_FANG": "आइस फ़ैंग",
     "ICE_PUNCH": "आइस पंच",
@@ -1235,6 +1239,7 @@
     "MUD_BOMB": "मड बम",
     "MUD_SHOT": "मड शॉट",
     "MUD_SLAP": "मड-स्लैप",
+    "MULTI_ATTACK": "Multi-Attack",
     "MYSTICAL_FIRE": "मिस्टिकल फ़ायर",
     "MYSTICAL_FIRE_PLUS": "मिस्टिकल फ़ायर+",
     "NATURES_MADNESS": "नेचर मैडनेस",
@@ -1319,7 +1324,7 @@
     "SMACK_DOWN": "स्मैक डाउन",
     "SNARL": "गुर्राना",
     "SNIPE_SHOT": "स्नाइप शॉट",
-    "SOAK": "Soak",
+    "SOAK": "सोक",
     "SOLAR_BEAM": "सोलर बीम",
     "SPACIAL_REND": "स्पेशियल रेंड​",
     "SPARK": "स्पार्क",
@@ -1386,5 +1391,5 @@
     "ZAP_CANNON_PLUS": "ज़ैप कैनन+",
     "ZEN_HEADBUTT": "ज़ेन हेडबट"
   },
-  "revision": "sha256-14ffa3376de04748f286b459c7a5e520d3f4a03813478e33925713b0eddefd3a"
+  "revision": "sha256-78a6f22755cceea736785acbb177ba063d845255315a85783c275b93376dbae4"
 }

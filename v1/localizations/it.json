@@ -1043,6 +1043,7 @@
     "AQUA_JET": "Acquagetto",
     "AQUA_STEP": "Idroballetto",
     "AQUA_TAIL": "Idrondata",
+    "ARMOR_CANNON": "Corazza Cannone",
     "ASTONISH": "Sgomento",
     "AURA_SPHERE": "Forzasfera",
     "AURA_WHEEL_DARK": "Ruota d’Aura",
@@ -1053,6 +1054,7 @@
     "BEHEMOTH_BASH": "Colpo Maestoso",
     "BEHEMOTH_BLADE": "Taglio Maestoso",
     "BITE": "Morso",
+    "BITTER_BLADE": "Lama del Rimorso",
     "BLAST_BURN": "Incendio",
     "BLAZE_KICK": "Calciardente",
     "BLEAKWIND_STORM": "Tempesta Boreale",
@@ -1095,6 +1097,7 @@
     "DIG": "Fossa",
     "DISARMING_VOICE": "Incantavoce",
     "DISCHARGE": "Scarica",
+    "DISCHARGE_PLUS": "Scarica+",
     "DIVE": "Sub",
     "DOOM_DESIRE": "Obbliderio",
     "DOUBLE_IRON_BASH": "Pugni Corazzati",
@@ -1190,6 +1193,7 @@
     "HYPER_BEAM": "Iper Raggio",
     "HYPER_FANG": "Iperzanna",
     "ICE_BEAM": "Geloraggio",
+    "ICE_BEAM_PLUS": "Geloraggio+",
     "ICE_BURN": "Vampagelida",
     "ICE_FANG": "Gelodenti",
     "ICE_PUNCH": "Gelopugno",
@@ -1235,6 +1239,7 @@
     "MUD_BOMB": "Pantanobomba",
     "MUD_SHOT": "Colpodifango",
     "MUD_SLAP": "Fangosberla",
+    "MULTI_ATTACK": "Multiattacco",
     "MYSTICAL_FIRE": "Magifiamma",
     "MYSTICAL_FIRE_PLUS": "Magifiamma+",
     "NATURES_MADNESS": "Ira della Natura",
@@ -1386,5 +1391,5 @@
     "ZAP_CANNON_PLUS": "Falcecannone+",
     "ZEN_HEADBUTT": "Cozzata Zen"
   },
-  "revision": "sha256-58e74cfdb96bd1a667de7d734fb93a6562447a6bb1d94011bd290ba51e86a94b"
+  "revision": "sha256-42c6ba68a2a29e2a57cd34ec41f1669ecd51b90132708979bc0b617424f41663"
 }

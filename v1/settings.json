@@ -359,7 +359,7 @@
       "name": "mountain",
       "title": "Mountain Cup",
       "cpLimit": "1500",
-      "active": true,
+      "active": false,
       "schedule": [
         {
           "from": "2026-12-08T13:00:00-08:00",
@@ -616,7 +616,7 @@
       "active": false
     }
   ],
-  "version": "1.49",
+  "version": "1.50",
   "forceAppVersion": "4.3.0",
   "showGblCalendar": true,
   "showMetaProfiles": true,

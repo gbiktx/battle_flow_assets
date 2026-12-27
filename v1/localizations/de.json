@@ -1043,6 +1043,7 @@
     "AQUA_JET": "Wasserdüse",
     "AQUA_STEP": "Wogentanz",
     "AQUA_TAIL": "Nassschweif",
+    "ARMOR_CANNON": "Rüstungskanone",
     "ASTONISH": "Erstauner",
     "AURA_SPHERE": "Aurasphäre",
     "AURA_WHEEL_DARK": "Aura-Rad",
@@ -1053,6 +1054,7 @@
     "BEHEMOTH_BASH": "Gigantenstoß",
     "BEHEMOTH_BLADE": "Gigantenhieb",
     "BITE": "Biss",
+    "BITTER_BLADE": "Reueschwert",
     "BLAST_BURN": "Lohekanonade",
     "BLAZE_KICK": "Feuerfeger",
     "BLEAKWIND_STORM": "Polarorkan",
@@ -1095,6 +1097,7 @@
     "DIG": "Schaufler",
     "DISARMING_VOICE": "Säuselstimme",
     "DISCHARGE": "Ladungsstoß",
+    "DISCHARGE_PLUS": "Ladungsstoß+",
     "DIVE": "Taucher",
     "DOOM_DESIRE": "Kismetwunsch",
     "DOUBLE_IRON_BASH": "Panzerfäuste",
@@ -1190,6 +1193,7 @@
     "HYPER_BEAM": "Hyperstrahl",
     "HYPER_FANG": "Hyperzahn",
     "ICE_BEAM": "Eisstrahl",
+    "ICE_BEAM_PLUS": "Eisstrahl+",
     "ICE_BURN": "Frosthauch",
     "ICE_FANG": "Eiszahn",
     "ICE_PUNCH": "Eishieb",
@@ -1235,6 +1239,7 @@
     "MUD_BOMB": "Schlammbombe",
     "MUD_SHOT": "Lehmschuss",
     "MUD_SLAP": "Lehmschelle",
+    "MULTI_ATTACK": "Multi-Angriff",
     "MYSTICAL_FIRE": "Magieflamme",
     "MYSTICAL_FIRE_PLUS": "Magieflamme+",
     "NATURES_MADNESS": "Naturzorn",
@@ -1386,5 +1391,5 @@
     "ZAP_CANNON_PLUS": "Blitzkanone+",
     "ZEN_HEADBUTT": "Zen-Kopfstoß"
   },
-  "revision": "sha256-f65b391a7fd806d8f2360d49e468ddf1d1b8cf7f251f34c889bb00f6c942adcb"
+  "revision": "sha256-20a2c1aa0116a9246028541c856f405a23bca2ed2ef2103118280d993bda8bee"
 }

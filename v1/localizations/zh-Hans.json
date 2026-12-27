@@ -1043,6 +1043,7 @@
     "AQUA_JET": "水流喷射",
     "AQUA_STEP": "流水旋舞",
     "AQUA_TAIL": "水流尾",
+    "ARMOR_CANNON": "铠农炮",
     "ASTONISH": "惊吓",
     "AURA_SPHERE": "波导弹",
     "AURA_WHEEL_DARK": "气场轮",
@@ -1053,6 +1054,7 @@
     "BEHEMOTH_BASH": "巨兽弹",
     "BEHEMOTH_BLADE": "巨兽斩",
     "BITE": "咬住",
+    "BITTER_BLADE": "悔念剑",
     "BLAST_BURN": "爆炸烈焰",
     "BLAZE_KICK": "火焰踢",
     "BLEAKWIND_STORM": "枯葉風暴",
@@ -1095,6 +1097,7 @@
     "DIG": "挖洞",
     "DISARMING_VOICE": "魅惑之声",
     "DISCHARGE": "放电",
+    "DISCHARGE_PLUS": "放电+",
     "DIVE": "潜水",
     "DOOM_DESIRE": "破灭之愿",
     "DOUBLE_IRON_BASH": "钢拳双击",
@@ -1190,6 +1193,7 @@
     "HYPER_BEAM": "破坏光线",
     "HYPER_FANG": "必杀门牙",
     "ICE_BEAM": "冰冻光束",
+    "ICE_BEAM_PLUS": "冰冻光束+",
     "ICE_BURN": "极寒冷焰",
     "ICE_FANG": "冰冻牙",
     "ICE_PUNCH": "冰冻拳",
@@ -1235,6 +1239,7 @@
     "MUD_BOMB": "泥巴炸弹",
     "MUD_SHOT": "泥巴射击",
     "MUD_SLAP": "掷泥",
+    "MULTI_ATTACK": "多属性攻击",
     "MYSTICAL_FIRE": "魔法火焰",
     "MYSTICAL_FIRE_PLUS": "魔法火焰+",
     "NATURES_MADNESS": "自然之怒",
@@ -1386,5 +1391,5 @@
     "ZAP_CANNON_PLUS": "电磁炮+",
     "ZEN_HEADBUTT": "意念头锤"
   },
-  "revision": "sha256-21b398a191653792631cddca9a518bbce3d37eae0ab115f659116948b0de47f6"
+  "revision": "sha256-093ddaebd0d611073715dc6f9a88cec8be0a60664fdaee9896a8ab8a117da2f5"
 }

@@ -1,22 +1,22 @@
 {
-  "dataVersion": "1.49",
+  "dataVersion": "1.50",
   "forceAppVersion": "4.3.0",
   "latestAppVersion": "4.6.0",
   "gameTranslations": {
     "schemaVersion": 1,
     "revisions": {
-      "de": "sha256-f65b391a7fd806d8f2360d49e468ddf1d1b8cf7f251f34c889bb00f6c942adcb",
-      "en": "sha256-310245468006f472a6e86d18a64ed94d56e7562c6175da95e2ea752bb91ead95",
-      "es": "sha256-9eceaa0fe3ae783abcf85f6fecf0314d61c76cdc4e91bf999ea45cc6cb96161f",
-      "es-419": "sha256-16dfec1e8e138b319c9cb29b7d3e439c1684f4dc6a56d1d935206befdc5db358",
-      "fr": "sha256-66112368b5976cc441656ab51d585dc8d916a5c7af32bcb8936f6aa42fc0476b",
-      "hi": "sha256-14ffa3376de04748f286b459c7a5e520d3f4a03813478e33925713b0eddefd3a",
-      "it": "sha256-58e74cfdb96bd1a667de7d734fb93a6562447a6bb1d94011bd290ba51e86a94b",
-      "ja": "sha256-e5d2db01ad2435bd1a25db2cb6908ea2c2dc8fb293ef2645f6679ca5dc0f50e4",
-      "ko": "sha256-2e1919c749719a98539db851523a1d205b70ea780af222a2b7d20e89d8bd15e9",
-      "pt": "sha256-c42ccf0093c4b6aaa5aa50e14adba70052e8679c83746851c6c832fb5a366638",
-      "zh-Hans": "sha256-21b398a191653792631cddca9a518bbce3d37eae0ab115f659116948b0de47f6",
-      "zh-Hant": "sha256-70716813e0b752d6c47ebb364b2ce3a2e75dd5dc82bcf1da2fce44905afc1841"
+      "de": "sha256-20a2c1aa0116a9246028541c856f405a23bca2ed2ef2103118280d993bda8bee",
+      "en": "sha256-679639a990ec55bdc4313dcf6fca45dcdfad1c695acbed16277ac19efe67301e",
+      "es": "sha256-3a44fb39ceffc93f0bab9fc5becac7ecd5346c15bd0a9011a8462993b2f877bd",
+      "es-419": "sha256-79238ec4fa5e9d135b622d001ebaf616055cada4b3b15cd23774ddf821f97be5",
+      "fr": "sha256-b3074545d23a4f4cb9f02e41af157f4f3fe2a2d413b11bbccc48d1e88d2abb0c",
+      "hi": "sha256-78a6f22755cceea736785acbb177ba063d845255315a85783c275b93376dbae4",
+      "it": "sha256-42c6ba68a2a29e2a57cd34ec41f1669ecd51b90132708979bc0b617424f41663",
+      "ja": "sha256-4846c802fbee7c6ccedaabe385fc35450cc46c6211c976149e20cb068c06f844",
+      "ko": "sha256-9f6672967b5a879e443adaecbbe14fc92a927f1a867304c367f58b4c93511273",
+      "pt": "sha256-66b2b473c9baac3901f2e4b4fdaae02860ffd142101712fca565e51cc56cb12e",
+      "zh-Hans": "sha256-093ddaebd0d611073715dc6f9a88cec8be0a60664fdaee9896a8ab8a117da2f5",
+      "zh-Hant": "sha256-4ea9c5c3cc47d0d95ce239ba06068cb8180aea47139013ce4355026f3bfe2a1b"
     }
   }
 }
